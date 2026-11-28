@@ -75,7 +75,7 @@ window.INVITATION_CONFIG = {
         caption: "",
       },
       {
-        src: "./media/gallery/02.webp?v=2",
+        src: "./media/gallery/02.webp?v=3",
         alt: "Aawaiz & Faiza Celebration",
         caption: "",
       },
