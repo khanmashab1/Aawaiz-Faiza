@@ -499,7 +499,7 @@ main {
   display: grid;
   gap: 16px 20px;
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-  max-width: 840px;
+  max-width: min(78%, 560px);
   width: 100%;
   margin: 10px auto 14px;
 }
@@ -2223,20 +2223,21 @@ textarea:focus-visible {
 
 @media (max-width: 600px) {
   .hero-content {
-    padding: 60px 14px 40px;
+    padding: 60px clamp(32px, 10vw, 55px) 40px;
     max-width: 100%;
   }
 
   .couple-names {
-    gap: 6px 10px;
+    gap: 6px 12px;
     width: 100%;
-    max-width: 100%;
+    max-width: min(74%, 295px);
+    margin: 10px auto 14px;
     grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   }
 
   #brideName, #groomName {
-    font-size: clamp(1.8rem, 6.2vw, 2.6rem);
-    line-height: 1.02;
+    font-size: clamp(1.8rem, 5.5vw, 2.3rem);
+    line-height: 1.0;
     white-space: normal;
     overflow-wrap: break-word;
     word-break: normal;
@@ -2252,7 +2253,7 @@ textarea:focus-visible {
   }
 
   .couple-names small {
-    font-size: 0.76rem;
+    font-size: 0.74rem;
     line-height: 1.2;
   }
 
