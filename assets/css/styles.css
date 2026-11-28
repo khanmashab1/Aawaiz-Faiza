@@ -446,6 +446,19 @@ main {
   opacity: .78;
 }
 
+.hero-monogram {
+  margin: 0 auto 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-monogram-svg {
+  width: clamp(80px, 18vw, 110px);
+  height: clamp(80px, 18vw, 110px);
+  filter: drop-shadow(0 4px 16px rgba(0, 0, 0, 0.65));
+}
+
 .hero-divider {
   align-items: center;
   display: flex;
