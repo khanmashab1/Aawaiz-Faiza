@@ -54,7 +54,7 @@ window.INVITATION_CONFIG = {
   wedding: {
     // Use a valid ISO date with the local UTC offset for an accurate countdown.
     isoDate: "2027-01-10T19:30:00+05:30",
-    date: "January 10, 2027 Inshallah",
+    date: "Sunday, January 10, 2027 Inshallah",
     day: "Sunday",
     time: "07:30 PM",
     timezone: "IST",
@@ -140,7 +140,7 @@ dressCode: {
     },
     {
       name: "Walima",
-      date: "January 10 Inshallah",
+      date: "Sunday, January 10, 2027 Inshallah",
       time: "7:30 PM",
       location: "The Vedanta farms, Nayab hall, Delhi meerut expressway",
       mapLink: "https://maps.app.goo.gl/z9VAux7LE7CRc8Jn7?g_st=iw",
