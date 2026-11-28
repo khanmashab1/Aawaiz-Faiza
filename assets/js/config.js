@@ -70,18 +70,18 @@ window.INVITATION_CONFIG = {
     // Replace gallery URLs with your own hosted files or image URLs.
     gallery: [
       {
-        src: "./media/gallery/01.webp",
-        alt: "A softly lit wedding detail",
+        src: "./media/gallery/01.webp?v=2",
+        alt: "Aawaiz & Faiza Wedding Moment",
         caption: "",
       },
       {
-        src: "./media/gallery/02.webp",
-        alt: "A joyful wedding celebration",
+        src: "./media/gallery/02.webp?v=2",
+        alt: "Aawaiz & Faiza Celebration",
         caption: "",
       },
       {
-        src: "./media/gallery/03.webp",
-        alt: "Elegant wedding florals and table setting",
+        src: "./media/gallery/03.webp?v=2",
+        alt: "Aawaiz & Faiza Portrait",
         caption: "",
       },
     ],
