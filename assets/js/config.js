@@ -20,7 +20,7 @@ window.INVITATION_CONFIG = {
       relation: "Son of",
       parents: "Mrs. & Mr. Mohd. Amjad",
       grandRelation: "Grandson of",
-      grandparents: "Late Mrs. & Mr. Mohd. Abdul Hamid",
+      grandparents: "Late Mrs. & Mr. Abdul Hamid",
     },
     bride: {
       name: "Faiza",
@@ -171,7 +171,7 @@ dressCode: {
       relation: "Son of",
       parents: "Mrs. & Mr. Mohd. Amjad",
       grandRelation: "Grandson of",
-      grandparents: "Late Mrs. & Mr. Mohd. Abdul Hamid",
+      grandparents: "Late Mrs. & Mr. Abdul Hamid",
     },
     bride: {
       name: "Faiza",
