@@ -2722,7 +2722,7 @@ img, video { image-rendering: auto; }
   }
 
   .nikkah-arch-overlay {
-    top: 19%;
+    top: 13%;
     width: 92%;
   }
 
@@ -2742,13 +2742,26 @@ img, video { image-rendering: auto; }
 
 .nikkah-arch-overlay {
   position: absolute;
-  top: 19.5%;
+  top: 13.5%;
   left: 50%;
   transform: translateX(-50%);
-  width: 84%;
+  width: 86%;
   text-align: center;
   pointer-events: none;
   z-index: 2;
+}
+
+.nikkah-arch-monogram {
+  margin: 0 auto 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nikkah-arch-monogram-img {
+  width: clamp(44px, 8.5vw, 62px);
+  height: clamp(44px, 8.5vw, 62px);
+  filter: drop-shadow(0 2px 6px rgba(60, 20, 10, 0.45));
 }
 
 .nikkah-arch-overlay .nikkah-badge {
