@@ -136,6 +136,7 @@ Object.entries(config.theme).forEach(([name, value]) => {
 
 function renderPreWeddingEvents() {
   const eventList = select("#preWeddingEvents");
+  if (!eventList) return;
 
   config.preWeddingEvents.forEach((event) => {
     const article = createElement("article");
