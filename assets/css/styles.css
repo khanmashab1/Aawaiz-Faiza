@@ -2941,6 +2941,15 @@ img, video { image-rendering: auto; }
   line-height: 1.25;
 }
 
+.ceremony-subval {
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--mauve);
+  margin-top: 3px;
+  line-height: 1.2;
+}
+
 .ceremony-divider {
   width: 1px;
   height: 38px;

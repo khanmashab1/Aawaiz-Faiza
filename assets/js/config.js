@@ -111,9 +111,9 @@ window.INVITATION_CONFIG = {
   ],
 
   venue: {
-    name: "Nayab Hall, Vedanta Farms",
+    name: "The Vedanta farms, Nayab hall",
     address:
-      "Ghaziabad, Uttar Pradesh 201015",
+      "Delhi meerut expressway",
     mapUrl: "https://maps.app.goo.gl/z9VAux7LE7CRc8Jn7?g_st=iw",
   },
 
@@ -135,14 +135,14 @@ dressCode: {
       name: "Nikkah Ceremony",
       date: "January 7 Inshallah",
       time: "7:30 PM",
-      location: "The Grandeur By Lavanya, Delhi",
+      location: "The grandeur by lavanya , moti nagar Delhi",
       mapLink: "https://maps.app.goo.gl/j2GdTjqTrvrHyCd69?g_st=iw",
     },
     {
       name: "Walima",
       date: "January 10 Inshallah",
       time: "7:30 PM",
-      location: "Nayab Hall, Vedanta Farms, Ghaziabad",
+      location: "The Vedanta farms, Nayab hall, Delhi meerut expressway",
       mapLink: "https://maps.app.goo.gl/z9VAux7LE7CRc8Jn7?g_st=iw",
     },
   ],
@@ -182,7 +182,7 @@ dressCode: {
     },
     date: "Thursday, January 7, 2027 Inshallah",
     time: "07:30 PM",
-    venue: "The Grandeur By Lavanya, Delhi",
+    venue: "The grandeur by lavanya , moti nagar Delhi",
     mapUrl: "https://maps.app.goo.gl/j2GdTjqTrvrHyCd69?g_st=iw",
     dua: "بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
     duaTranslation: "May Allah bless you both, shower His blessings upon you, and join you together in goodness.",
