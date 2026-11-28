@@ -53,10 +53,10 @@ window.INVITATION_CONFIG = {
 
   wedding: {
     // Use a valid ISO date with the local UTC offset for an accurate countdown.
-    isoDate: "2027-01-10T19:30:00+05:30",
+    isoDate: "2027-01-10T20:00:00+05:30",
     date: "Sunday, January 10, 2027 Inshallah",
     day: "Sunday",
-    time: "07:30 PM",
+    time: "08:00 PM",
     timezone: "IST",
   },
 
@@ -89,7 +89,7 @@ window.INVITATION_CONFIG = {
 
   program: [
     {
-      time: "07:30 PM",
+      time: "08:00 PM",
       title: "Guest Arrival",
       note: "An evening made special by your presence",
     },
@@ -111,9 +111,9 @@ window.INVITATION_CONFIG = {
   ],
 
   venue: {
-    name: "The Vedanta farms, Nayab hall",
+    name: "The Vedanta Farms, Nayab Hall",
     address:
-      "Delhi meerut expressway",
+      "Delhi Meerut Expressway",
     mapUrl: "https://maps.app.goo.gl/z9VAux7LE7CRc8Jn7?g_st=iw",
   },
 
@@ -134,15 +134,15 @@ dressCode: {
     {
       name: "Nikkah Ceremony",
       date: "January 7 Inshallah",
-      time: "7:30 PM",
-      location: "The grandeur by lavanya , moti nagar Delhi",
+      time: "8:00 PM",
+      location: "The Grandeur by Lavanya, Moti Nagar, Delhi",
       mapLink: "https://maps.app.goo.gl/j2GdTjqTrvrHyCd69?g_st=iw",
     },
     {
       name: "Walima",
       date: "Sunday, January 10, 2027 Inshallah",
-      time: "7:30 PM",
-      location: "The Vedanta farms, Nayab hall, Delhi meerut expressway",
+      time: "8:00 PM",
+      location: "The Vedanta Farms, Nayab Hall, Delhi Meerut Expressway",
       mapLink: "https://maps.app.goo.gl/z9VAux7LE7CRc8Jn7?g_st=iw",
     },
   ],
@@ -181,8 +181,8 @@ dressCode: {
       grandparents: "Late Mrs. & Mr. Al-Haj Masood Ahmed",
     },
     date: "Thursday, January 7, 2027 Inshallah",
-    time: "07:30 PM",
-    venue: "The grandeur by lavanya , moti nagar Delhi",
+    time: "08:00 PM",
+    venue: "The Grandeur by Lavanya, Moti Nagar, Delhi",
     mapUrl: "https://maps.app.goo.gl/j2GdTjqTrvrHyCd69?g_st=iw",
     dua: "بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
     duaTranslation: "May Allah bless you both, shower His blessings upon you, and join you together in goodness.",
