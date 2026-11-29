@@ -1544,114 +1544,112 @@ cursor: pointer;
   }
 }
 
-/* ==================== GIFTS ==================== */
+/* ==================== GIFTS & WARM WISHES ==================== */
 
 .gifts-section {
+  position: relative;
   align-items: center;
   display: flex;
   justify-content: center;
   overflow: hidden;
   text-align: center;
   background: radial-gradient(
-    circle at center,
-    #510B13,
-    var(--plum) 58%,
-    #260306
-    );
-  color: var(--ivory);
-}
-.gift-bloom {
-  height: 670px;
-  left: 50%;
-  position: absolute;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  width: 670px;
-}
-
-.gift-bloom::before {
-  content: "";
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  border-radius: 50%;
-  transform: translate(-50%, -50%);
-  border: 1px solid color-mix(
-    in srgb,
-    var(--champagne) 22%,
-    transparent
+    circle at 50% 36%,
+    #5a0c15 0%,
+    #3f060c 55%,
+    #220205 100%
   );
-}
-
-.gift-bloom::before {
-  width: 72%;
-  height: 72%;
-}
-
-.gift-bloom::after {
-  width: 48%;
-  height: 48%;
-}
-
-.gift-bloom i {
-  display: none;
+  color: var(--ivory);
+  padding: 85px 20px 95px;
 }
 
 .gift-copy {
   max-width: 680px;
-  padding: 0 28px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 16px;
   position: relative;
   z-index: 2;
 }
 
-.gift-copy .eyebrow {
+/* Central gold circle ring behind wishes text matching reference card */
+.wishes-circle-ring {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(440px, 88vw);
+  height: min(440px, 88vw);
+  border: 1.2px solid color-mix(in srgb, var(--champagne) 45%, transparent);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.wishes-eyebrow {
+  display: block;
+  font-family: var(--font-body);
+  font-size: clamp(0.72rem, 1.8vw, 0.82rem);
+  font-weight: 650;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
   color: var(--champagne);
+  margin: 0 auto 12px;
+  position: relative;
+  z-index: 1;
 }
 
-.gift-copy h2 {
-  color: var(--ivory);
-}
-
-.gift-copy p {
-  font-family: var(--font-display);
-  font-size: 1.08rem;
-  font-style: italic;
-  line-height: 1.8;
-  margin: 26px auto 0;
-  opacity: .78;
-  color: color-mix(
-    in srgb,
-    var(--ivory) 78%,
-    transparent
-    );
+.wishes-title {
+  font-family: var(--font-script) !important;
+  font-size: clamp(3.2rem, 8.5vw, 5rem) !important;
+  font-weight: 400 !important;
+  color: #FFFFFF !important;
+  line-height: 1.08 !important;
+  letter-spacing: 0 !important;
+  margin: 0 auto 14px !important;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+  position: relative;
+  z-index: 1;
 }
 
 .wishes-sub {
   font-family: var(--font-display) !important;
-  font-size: 1.15rem !important;
-  font-style: italic;
-  margin: 10px auto 0 !important;
-  color: var(--ivory) !important;
-  opacity: .9 !important;
+  font-size: clamp(1.1rem, 3.2vw, 1.35rem) !important;
+  font-style: italic !important;
+  font-weight: 500 !important;
+  color: #FFFFFF !important;
+  opacity: 0.95 !important;
+  margin: 0 auto 30px !important;
+  letter-spacing: 0.02em !important;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+  position: relative;
+  z-index: 1;
 }
 
+/* Hosted By box matching reference card */
 .hosted-by-box {
-  margin: 32px auto 0;
-  padding: 22px 28px;
-  max-width: 640px;
-  background: color-mix(in srgb, var(--champagne) 10%, transparent);
-  border: 1px solid color-mix(in srgb, var(--champagne) 35%, transparent);
+  position: relative;
+  z-index: 2;
+  margin: 0 auto;
+  max-width: 660px;
+  padding: 26px 32px 24px;
+  background: rgba(28, 4, 8, 0.58);
+  border: 1.2px solid color-mix(in srgb, var(--champagne) 65%, transparent);
   border-radius: 14px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
 }
 
 .hosted-label {
   display: block;
-  font-size: 0.64rem;
+  font-family: var(--font-body);
+  font-size: clamp(0.64rem, 1.8vw, 0.74rem);
   font-weight: 650;
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--champagne);
-  margin-bottom: 12px;
+  margin-bottom: 14px;
 }
 
 .hosted-names {
@@ -1659,21 +1657,123 @@ cursor: pointer;
   align-items: center;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 12px 18px;
+  gap: 8px 14px;
 }
 
 .hosted-item {
   font-family: var(--font-display);
-  font-size: clamp(1.1rem, 3.5vw, 1.35rem);
+  font-size: clamp(1.15rem, 3.5vw, 1.45rem);
   font-weight: 600;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.04em;
   color: #FFFFFF;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
 }
 
 .hosted-sep {
   color: var(--champagne);
-  font-size: 0.72rem;
+  font-size: 0.85rem;
+}
+
+.hosted-divider {
+  border-top: 1px dashed color-mix(in srgb, var(--champagne) 45%, transparent);
+  margin: 16px auto 14px;
+  width: 95%;
+}
+
+.hosted-host-name {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(1.2rem, 3.6vw, 1.55rem);
+  color: #FFFFFF;
+  margin: 0 auto 14px;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+.hosted-by-box .hosted-contacts {
+  border-top: none;
+  margin-top: 0;
+  padding-top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.hosted-by-box .contacts-label {
+  font-family: var(--font-body);
+  font-size: clamp(0.62rem, 1.6vw, 0.72rem);
+  font-weight: 650;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--champagne);
+  opacity: 1;
+  margin-bottom: 2px;
+}
+
+.hosted-by-box .contact-numbers {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+
+.hosted-by-box .contact-number {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-body);
+  font-size: clamp(0.92rem, 2.4vw, 1.05rem);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #FFFFFF;
+  text-decoration: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.hosted-by-box .contact-number:hover,
+.hosted-by-box .contact-number:focus-visible {
+  opacity: 0.82;
+  transform: translateY(-1px);
+}
+
+.hosted-by-box .phone-icon {
+  width: 14px;
+  height: 14px;
+  stroke: var(--champagne);
+  flex-shrink: 0;
+}
+
+.hosted-by-box .contact-sep {
+  color: var(--champagne);
+  opacity: 0.65;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 600px) {
+  .gifts-section {
+    padding: 70px 16px 80px;
+  }
+  .wishes-circle-ring {
+    top: 5px;
+    width: min(340px, 90vw);
+    height: min(340px, 90vw);
+  }
+  .hosted-by-box {
+    padding: 20px 14px 18px;
+    width: 100%;
+  }
+  .hosted-names {
+    gap: 6px 10px;
+  }
+  .hosted-by-box .contact-numbers {
+    gap: 6px 10px;
+  }
+  .hosted-by-box .contact-number {
+    font-size: 0.92rem;
+  }
 }
 
 /* ==================== RSVP ==================== */
@@ -3360,7 +3460,7 @@ img, video { image-rendering: auto; }
 }
 
 .hosted-by-box .contact-number {
-  color: var(--champagne);
+  color: #FFFFFF;
 }
 
 .contact-number:hover,
